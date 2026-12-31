@@ -59,6 +59,7 @@ else:
 print("\nQuiz Completed!")
 print("Student Name:", name)
 print("Your Final Score:", score, "/ 4")
+print("Congratulations!")
 
 
 if score == 4:
